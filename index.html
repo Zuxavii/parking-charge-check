@@ -409,7 +409,7 @@ function showResult(){
       clause = ["Appeals Charter (exemptions)"];
       letter = `I appeal parking charge [reference] dated [date], issued at [location]. The vehicle was [an emergency services vehicle displaying a BMA/Health Emergency badge / a breakdown recovery vehicle recovering a broken-down vehicle]. Under the exemptions in the Appeals Charter to the Private Parking Code of Practice (in force 21 December 2026), no parking charge should have been issued. I ask that the charge be cancelled immediately. If this is not resolved, I will refer the matter to the appropriate second-stage appeals service (Code clause 8.3.6).`;
     } else if (state.exemptType === "badge"){
-      badge = '<span class="badge warn">Blue Badge alone doesn't exempt you</span>';
+      badge = `<span class="badge warn">Blue Badge alone doesn't exempt you</span>`;
       verdict = "A Blue Badge in a normal bay is still a chargeable parking event";
       body = `<p>Holding a Blue Badge does not by itself exempt you from charges in ordinary bays — the Charter's exemptions cover specific situations (e.g. parked in a valid Blue Badge bay with the badge displayed, or waiting for a pickup where local rules allow). Check where you were parked and whether you displayed the badge correctly; if you were in a valid Blue Badge bay, cite that. Otherwise appeal on the merits (signage, terms, mitigating circumstances).</p>`;
       clause = ["Appeals Charter (exemptions)", "Code Annex B (scope)"];
