@@ -10,82 +10,143 @@
 <meta property="og:type" content="website">
 <style>
 :root{
-  --ink:#14213d; --ink-soft:#3d4a63; --brand:#14213d; --accent:#fca311; --accent-dark:#d98a06;
-  --bg:#f7f8fa; --card:#ffffff; --line:#e3e7ee; --ok:#1e7d4f; --ok-bg:#e8f5ee; --warn:#9a6700; --warn-bg:#fff6e0; --bad:#8a1c1c; --bad-bg:#fdecec;
-  --radius:12px; --max:860px;
+  --bg:#141417; --bg2:#1e1e24; --paper:#f5f1e6; --ink:#17171a;
+  --yellow:#ffd60a; --yellow-dk:#d9b400; --chalk:#f2efe6; --mut:#a7a7b0; --line:#2e2e36;
+  --ok-bg:#c9f2d4; --ok-in:#0c3d20; --warn-bg:#ffe9a6; --warn-in:#5a4200; --bad-bg:#ffcfcc; --bad-in:#6d130e;
+  --max:980px;
 }
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
-header{background:var(--ink);color:#fff;padding:28px 20px}
-.header-inner{max-width:var(--max);margin:0 auto}
-.brand{display:flex;align-items:center;gap:12px}
-.brand svg{flex:0 0 auto}
-h1{font-size:1.5rem;margin:0}
-.tagline{margin:8px 0 0;color:#cdd6e4;font-size:.98rem;max-width:60ch}
-main{max-width:var(--max);margin:0 auto;padding:24px 20px 48px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin:0 0 20px}
-.card h2{margin:0 0 10px;font-size:1.15rem}
-.card h3{margin:16px 0 6px;font-size:1rem}
-.muted{color:var(--ink-soft);font-size:.92rem}
-.btn{display:inline-block;background:var(--accent);color:var(--ink);border:none;border-radius:8px;padding:11px 20px;font-size:1rem;font-weight:600;cursor:pointer}
-.btn:hover{background:var(--accent-dark);color:#fff}
-.btn.secondary{background:#fff;color:var(--ink);border:1px solid var(--line);font-weight:500}
-.btn.secondary:hover{background:var(--bg);color:var(--ink)}
-fieldset{border:none;margin:0 0 14px;padding:0}
-legend{font-weight:600;margin-bottom:8px;padding:0}
-label.opt{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:6px 0;cursor:pointer;background:#fff}
-label.opt:hover{border-color:var(--accent)}
-label.opt input{margin-top:3px}
-input[type=date],input[type=number],textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
-textarea{min-height:180px;font-family:ui-monospace,Consolas,monospace;font-size:.88rem}
-.badge{display:inline-block;border-radius:999px;padding:3px 12px;font-size:.8rem;font-weight:700;letter-spacing:.02em}
-.badge.ok{background:var(--ok-bg);color:var(--ok)}
-.badge.warn{background:var(--warn-bg);color:var(--warn)}
-.badge.bad{background:var(--bad-bg);color:var(--bad)}
-.timeline{list-style:none;margin:10px 0;padding:0}
-.timeline li{padding:8px 0 8px 26px;position:relative;border-left:2px solid var(--line);margin-left:8px}
-.timeline li::before{content:"";position:absolute;left:-6px;top:14px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--chalk);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55}
+::selection{background:var(--yellow);color:#000}
+
+/* top bar */
+.topbar{max-width:var(--max);margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:14px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.08em;font-size:.95rem}
+.logo{width:32px;height:32px;background:var(--yellow);color:#000;border:2px solid #000;box-shadow:3px 3px 0 #000;display:grid;place-items:center;font-weight:900;font-size:1.1rem;border-radius:6px}
+.topbar .tag{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);text-align:right}
+
+/* hazard stripe */
+.hazard{height:10px;background:repeating-linear-gradient(-45deg,var(--yellow) 0 14px,#101013 14px 28px);border-bottom:2px solid #000}
+
+/* hero */
+.hero{max-width:var(--max);margin:0 auto;padding:58px 20px 40px}
+.hero .kicker{display:inline-block;background:var(--yellow);color:#000;border:2px solid #000;box-shadow:4px 4px 0 #000;border-radius:6px;padding:4px 12px;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin-bottom:20px}
+.hero h1{margin:0 0 16px;font-size:clamp(2.5rem,7vw,4.4rem);line-height:1.0;text-transform:uppercase;font-weight:900;letter-spacing:-.015em}
+.hero h1 .hl{background:linear-gradient(transparent 64%,var(--yellow) 64%);padding:0 6px}
+.hero p{max-width:58ch;color:var(--mut);font-size:1.05rem;margin:0 0 26px}
+.hero p b{color:var(--chalk)}
+
+/* buttons */
+.btn{display:inline-block;background:var(--yellow);color:#000;border:2px solid #000;border-radius:8px;padding:13px 24px;font-size:.95rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;cursor:pointer;box-shadow:5px 5px 0 #000;transition:transform .06s,box-shadow .06s}
+.btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 #000}
+.btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 #000}
+.btn.secondary{background:var(--paper);color:var(--ink);box-shadow:4px 4px 0 rgba(0,0,0,.45)}
+.btn.secondary:hover{box-shadow:2px 2px 0 rgba(0,0,0,.45)}
+
+/* layout */
+main{max-width:var(--max);margin:0 auto;padding:10px 20px 70px;display:grid;gap:30px}
+
+/* ticket cards */
+.ticket{position:relative;background:var(--paper);color:var(--ink);border:2px solid #0d0d0f;border-radius:12px;padding:28px;box-shadow:9px 9px 0 rgba(0,0,0,.55)}
+.ticket .kicker{display:flex;align-items:center;gap:10px;font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;margin-bottom:12px}
+.ticket .kicker::before{content:"";width:13px;height:13px;background:var(--yellow);border:2px solid #0d0d0f;border-radius:3px;flex:0 0 auto}
+.ticket h2{margin:0 0 10px;font-size:1.45rem;font-weight:900;text-transform:uppercase;letter-spacing:.01em;line-height:1.15}
+.ticket h3{margin:18px 0 6px;font-size:1rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em}
+.ticket p{margin:8px 0}
+.ticket a{color:#0d0d0f;text-decoration-thickness:2px;text-decoration-color:var(--yellow-dk)}
+.ticket a:hover{background:var(--yellow)}
+.muted{color:#5a5a63;font-size:.92rem}
+.small-note{font-size:.82rem;color:#5a5a63}
+ul.plain{padding-left:22px;margin:8px 0}
+ul.plain li{margin:6px 0}
+ul.plain li::marker{color:#0d0d0f}
+
+/* barcode strip */
+.barcode{height:30px;margin-top:18px;border-radius:3px;background:repeating-linear-gradient(90deg,#0d0d0f 0 2px,transparent 2px 4px,#0d0d0f 4px 7px,transparent 7px 9px,#0d0d0f 9px 11px,transparent 11px 15px,#0d0d0f 15px 18px,transparent 18px 20px)}
+
+/* notice on dark */
+.notice{background:var(--bg2);border:2px solid var(--yellow);border-radius:12px;padding:16px 18px;box-shadow:7px 7px 0 rgba(0,0,0,.5);font-size:.93rem}
+.notice b{color:var(--yellow)}
+.notice a{color:var(--yellow)}
+
+/* wizard form bits (rendered by JS) */
+.progress{font-size:.75rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#6b6b74;margin-bottom:12px}
+fieldset{border:none;margin:0 0 16px;padding:0}
+legend{font-weight:800;margin-bottom:10px;padding:0;font-size:1.02rem}
+label.opt{display:flex;gap:11px;align-items:flex-start;background:#fff;border:2px solid #0d0d0f;border-radius:9px;padding:11px 13px;margin:8px 0;cursor:pointer;box-shadow:3px 3px 0 rgba(0,0,0,.28);transition:transform .06s,box-shadow .06s}
+label.opt:hover{transform:translate(1px,1px);box-shadow:2px 2px 0 rgba(0,0,0,.28);background:#fffbe8}
+label.opt input{margin-top:3px;accent-color:#0d0d0f}
+input[type=date],input[type=number],textarea{width:100%;padding:11px;border:2px solid #0d0d0f;border-radius:7px;font:inherit;background:#fff;color:var(--ink)}
+textarea{min-height:190px;font-family:ui-monospace,Consolas,monospace;font-size:.86rem}
+
+/* badges / clause chips */
+.badge{display:inline-block;border:2px solid #0d0d0f;border-radius:7px;padding:5px 14px;font-size:.78rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase;box-shadow:3px 3px 0 rgba(0,0,0,.35)}
+.badge.ok{background:var(--ok-bg);color:var(--ok-in)}
+.badge.warn{background:var(--warn-bg);color:var(--warn-in)}
+.badge.bad{background:var(--bad-bg);color:var(--bad-in)}
+.clause{display:inline-block;margin:3px 4px 3px 0;padding:2px 9px;font-size:.78rem;font-weight:600;color:#43434c;background:transparent;border:1.5px dashed #8a8a94;border-radius:5px}
+
+/* timeline as a road */
+.timeline{list-style:none;margin:12px 0;padding:0}
+.timeline li{position:relative;margin:0 0 4px 10px;padding:9px 0 9px 26px;border-left:3px dashed #9a9aa4}
+.timeline li::before{content:"";position:absolute;left:-9px;top:15px;width:13px;height:13px;background:var(--yellow);border:2px solid #0d0d0f;border-radius:3px}
 .timeline b{display:block}
-.clause{font-size:.82rem;color:var(--ink-soft);background:var(--bg);border-radius:6px;padding:2px 8px;display:inline-block;margin:2px 4px 2px 0}
-.progress{font-size:.8rem;color:var(--ink-soft);margin-bottom:8px}
-footer{border-top:1px solid var(--line);padding:22px 20px;max-width:var(--max);margin:0 auto;color:var(--ink-soft);font-size:.85rem}
-a{color:var(--ink)}
-.disclaimer{background:var(--warn-bg);border:1px solid #f0dca8;border-radius:var(--radius);padding:14px 16px;font-size:.9rem;margin:0 0 20px}
-.small-note{font-size:.82rem;color:var(--ink-soft)}
-ul.plain{padding-left:20px;margin:8px 0}
-ul.plain li{margin:4px 0}
-@media (max-width:560px){h1{font-size:1.25rem}.card{padding:16px}}
+
+/* perforated stub divider (result) */
+.stub{border-top:3px dashed #0d0d0f;margin:20px -28px;position:relative}
+.stub::before,.stub::after{content:"";position:absolute;top:-13px;width:24px;height:24px;border-radius:50%;background:var(--bg);border:2px solid #0d0d0f}
+.stub::before{left:-15px}
+.stub::after{right:-15px}
+
+footer{max-width:var(--max);margin:0 auto;padding:26px 20px 40px;border-top:1px solid var(--line);color:var(--mut);font-size:.85rem}
+footer a{color:var(--yellow)}
+
+@media (max-width:600px){
+  .ticket{padding:20px;box-shadow:6px 6px 0 rgba(0,0,0,.55)}
+  .stub{margin:16px -20px}
+  .topbar .tag{display:none}
+  .hero{padding:40px 20px 30px}
+}
 </style>
 </head>
 <body>
-<header>
-  <div class="header-inner">
-    <div class="brand">
-      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="7" fill="#fca311"/><text x="17" y="24" font-family="Arial,sans-serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#14213d">P</text></svg>
-      <div><h1>Parking Charge Check</h1></div>
-    </div>
-    <p class="tagline">Is your private parking charge valid under the new UK Code of Practice? Free checker for charges issued from 21 December 2026 — cancellation grounds, £20 reductions, appeal deadlines, and what changes in March 2027.</p>
-  </div>
-</header>
+
+<div class="topbar">
+  <div class="brand"><span class="logo">P</span>PARKING CHARGE CHECK</div>
+  <div class="tag">Free · No cookies · No sign-up</div>
+</div>
+<div class="hazard" aria-hidden="true"></div>
+
+<div class="hero">
+  <span class="kicker">New UK Code · In force 21 Dec 2026</span>
+  <h1>Is your parking charge <span class="hl">valid?</span></h1>
+  <p>The rules changed on <b>21 December 2026</b>. Check your private parking charge in about a minute — grace periods, the £100 cap, £20 reductions, cancellations — and get appeal wording that cites the <b>actual clauses</b>. No middlemen, no fees.</p>
+  <button class="btn" onclick="start()">Check my charge →</button>
+</div>
+
 <main>
 
-<div class="disclaimer"><b>Guidance, not legal advice.</b> This tool explains the Private Parking Code of Practice (in force 21&nbsp;December&nbsp;2026) in plain English. It cannot decide your case. For free specialist help in England and Wales, see <a href="https://www.citizensadvice.org.uk/consumer/guarantees-and-warranties/parking-fines-and-charges/" rel="noopener">Citizens Advice</a> or <a href="https://www.ipsea.org.uk/" rel="noopener">IPSEA</a>-style specialist charities for your situation.</div>
+<div class="notice"><b>Guidance, not legal advice.</b> This tool explains the Private Parking Code of Practice in plain English. It cannot decide your case. For free specialist help, see <a href="https://www.citizensadvice.org.uk/consumer/guarantees-and-warranties/parking-fines-and-charges/" rel="noopener">Citizens Advice</a>.</div>
 
-<div class="card" id="intro">
-  <h2>Check your parking charge in about a minute</h2>
+<div class="ticket" id="intro">
+  <div class="kicker">The checker</div>
+  <h2>Check your charge in about a minute</h2>
   <p class="muted">The <b>Private Parking Code of Practice</b> came into force on <b>21 December 2026</b>, replacing the old industry code. It gives you new rights: minimum grace periods, cancellation for circumstances beyond your control, and £20 reductions for genuine mistakes. Answer a few questions and this tool tells you which rule — if any — applies to your charge, your deadlines, and wording you can copy into an appeal.</p>
   <ul class="plain muted">
     <li><b>Private, by design:</b> nothing you type is stored or sent anywhere. No cookies, no accounts.</li>
     <li><b>Free:</b> no sign-up, no "no win no fee" middlemen.</li>
     <li><b>Sourced:</b> built from the Code itself (66 pages, ISBN 978-1-5286-6866-8) and government guidance — links at the bottom.</li>
   </ul>
-  <button class="btn" onclick="start()">Check my charge</button>
+  <button class="btn" onclick="start()">Start the checker</button>
+  <div class="barcode" aria-hidden="true"></div>
 </div>
 
-<div class="card" id="wizard" hidden></div>
-<div class="card" id="result" hidden></div>
+<div class="ticket" id="wizard" hidden></div>
+<div class="ticket" id="result" hidden></div>
 
-<div class="card">
+<div class="ticket">
+  <div class="kicker">01 · The changes</div>
   <h2>What changed on 21 December 2026</h2>
   <p class="muted">The Code replaced the parking industry's own Sector Single Code and applies across England, Scotland and Wales. The headline changes:</p>
   <ul class="plain">
@@ -99,7 +160,8 @@ ul.plain li{margin:4px 0}
   <p class="small-note"><b>Important:</b> the Code is <b>not retrospective</b>. Charges for events before 21 December 2026 fall under the old rules — you can still appeal them, but under the previous code and the appeals service named on your notice.</p>
 </div>
 
-<div class="card">
+<div class="ticket">
+  <div class="kicker">02 · What's next</div>
   <h2>What changes on 19 March 2027</h2>
   <p class="muted">The government's transitional enforcement policy gives operators until <b>19 March 2027</b> to comply with these standards. After that date, non-compliance is enforceable:</p>
   <ul class="plain">
@@ -112,7 +174,8 @@ ul.plain li{margin:4px 0}
   <p class="small-note">A further consultation on 5-minute periods at pick-up/drop-off zones is planned for 2027.</p>
 </div>
 
-<div class="card">
+<div class="ticket">
+  <div class="kicker">03 · Deadlines</div>
   <h2>Key numbers to remember</h2>
   <ul class="timeline">
     <li><b>21 December 2026</b> — Code in force. Charges from this date are judged against it.</li>
@@ -125,15 +188,17 @@ ul.plain li{margin:4px 0}
   </ul>
 </div>
 
-<div class="card">
+<div class="ticket">
+  <div class="kicker">04 · Appeals</div>
   <h2>Where to appeal</h2>
   <p><b>First stage:</b> the parking operator, using the contact details on your charge notice. They must decide within 28 days and must follow the Appeals Charter.</p>
   <p><b>Second stage:</b> if rejected, you have a right to a binding decision from the appropriate second-stage appeals service (the Code doesn't name one — it depends on the operator's trade association; the independent bodies replacing them are being set up). The service's own deadline for referring your appeal is usually stated on the operator's rejection letter — check it carefully, as it's often shorter than the first-stage window.</p>
   <p class="small-note">Council-issued Penalty Charge Notices (on-street parking) are a different process entirely — this tool covers private land only.</p>
 </div>
 
-<div class="card">
-  <h2>Sources</h2>
+<div class="ticket">
+  <div class="kicker">05 · Sources</div>
+  <h2>Where this comes from</h2>
   <ul class="plain muted">
     <li><a href="https://www.gov.uk/government/publications/private-parking-code-of-practice" rel="noopener">Private Parking Code of Practice — GOV.UK</a> (in force 21 Dec 2026)</li>
     <li><a href="https://www.gov.uk/government/publications/private-parking-code-of-practice/private-parking-code-of-practice-transitional-enforcement-policy" rel="noopener">Transitional enforcement policy — GOV.UK</a> (19 March 2027 deadlines)</li>
@@ -143,6 +208,7 @@ ul.plain li{margin:4px 0}
 </div>
 
 </main>
+
 <footer>
   <p>Parking Charge Check — a free, independent explainer. Not affiliated with any parking operator, trade association or appeals service. Not legal advice.</p>
   <p>Questions or corrections: <a href="mailto:peppercornpath@gmail.com">peppercornpath@gmail.com</a></p>
@@ -257,7 +323,7 @@ function showOldRules(){
   result.hidden = false;
   result.innerHTML = `
     <span class="badge warn">Old rules apply</span>
-    <h2 style="margin:10px 0 6px">This event predates the new Code</h2>
+    <h2 style="margin:12px 0 6px">This event predates the new Code</h2>
     <p>The Code is <b>not retrospective</b> — it doesn't apply to events or disputes before <b>21 December 2026</b>. Your charge is judged under the previous industry code (the Sector Single Code) and the terms on your notice.</p>
     <p>You can still appeal:</p>
     <ul class="plain">
@@ -380,9 +446,10 @@ function showResult(){
   const clauseHtml = clause.map(c => `<span class="clause">${c}</span>`).join("");
   result.innerHTML = `
     ${badge}
-    <h2 style="margin:10px 0 6px">${verdict}</h2>
+    <h2 style="margin:12px 0 6px">${verdict}</h2>
     ${body}
     <div>${clauseHtml}</div>
+    <div class="stub" aria-hidden="true"></div>
     <h3>Your deadlines</h3>
     <ul class="timeline">
       <li><b>Appeal within 28 days</b> of the notice being delivered to you — operator's first stage. <span class="clause">Code clause 8.3</span></li>
