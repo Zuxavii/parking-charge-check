@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parking Charge Check — is your private parking charge valid? (New UK Code, Dec 2026)</title>
+<meta name="description" content="Free checker for private parking charges under the UK Private Parking Code of Practice (in force 21 December 2026). Find out if your charge should be cancelled or reduced to £20, your appeal deadlines, and what changes in March 2027.">
+<meta property="og:title" content="Parking Charge Check — is your private parking charge valid?">
+<meta property="og:description" content="Check your private parking charge against the new UK Code of Practice: grace periods, £20 reductions, cancellations, appeal deadlines.">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#14213d; --ink-soft:#3d4a63; --brand:#14213d; --accent:#fca311; --accent-dark:#d98a06;
+  --bg:#f7f8fa; --card:#ffffff; --line:#e3e7ee; --ok:#1e7d4f; --ok-bg:#e8f5ee; --warn:#9a6700; --warn-bg:#fff6e0; --bad:#8a1c1c; --bad-bg:#fdecec;
+  --radius:12px; --max:860px;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+header{background:var(--ink);color:#fff;padding:28px 20px}
+.header-inner{max-width:var(--max);margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{flex:0 0 auto}
+h1{font-size:1.5rem;margin:0}
+.tagline{margin:8px 0 0;color:#cdd6e4;font-size:.98rem;max-width:60ch}
+main{max-width:var(--max);margin:0 auto;padding:24px 20px 48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin:0 0 20px}
+.card h2{margin:0 0 10px;font-size:1.15rem}
+.card h3{margin:16px 0 6px;font-size:1rem}
+.muted{color:var(--ink-soft);font-size:.92rem}
+.btn{display:inline-block;background:var(--accent);color:var(--ink);border:none;border-radius:8px;padding:11px 20px;font-size:1rem;font-weight:600;cursor:pointer}
+.btn:hover{background:var(--accent-dark);color:#fff}
+.btn.secondary{background:#fff;color:var(--ink);border:1px solid var(--line);font-weight:500}
+.btn.secondary:hover{background:var(--bg);color:var(--ink)}
+fieldset{border:none;margin:0 0 14px;padding:0}
+legend{font-weight:600;margin-bottom:8px;padding:0}
+label.opt{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:6px 0;cursor:pointer;background:#fff}
+label.opt:hover{border-color:var(--accent)}
+label.opt input{margin-top:3px}
+input[type=date],input[type=number],textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+textarea{min-height:180px;font-family:ui-monospace,Consolas,monospace;font-size:.88rem}
+.badge{display:inline-block;border-radius:999px;padding:3px 12px;font-size:.8rem;font-weight:700;letter-spacing:.02em}
+.badge.ok{background:var(--ok-bg);color:var(--ok)}
+.badge.warn{background:var(--warn-bg);color:var(--warn)}
+.badge.bad{background:var(--bad-bg);color:var(--bad)}
+.timeline{list-style:none;margin:10px 0;padding:0}
+.timeline li{padding:8px 0 8px 26px;position:relative;border-left:2px solid var(--line);margin-left:8px}
+.timeline li::before{content:"";position:absolute;left:-6px;top:14px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.timeline b{display:block}
+.clause{font-size:.82rem;color:var(--ink-soft);background:var(--bg);border-radius:6px;padding:2px 8px;display:inline-block;margin:2px 4px 2px 0}
+.progress{font-size:.8rem;color:var(--ink-soft);margin-bottom:8px}
+footer{border-top:1px solid var(--line);padding:22px 20px;max-width:var(--max);margin:0 auto;color:var(--ink-soft);font-size:.85rem}
+a{color:var(--ink)}
+.disclaimer{background:var(--warn-bg);border:1px solid #f0dca8;border-radius:var(--radius);padding:14px 16px;font-size:.9rem;margin:0 0 20px}
+.small-note{font-size:.82rem;color:var(--ink-soft)}
+ul.plain{padding-left:20px;margin:8px 0}
+ul.plain li{margin:4px 0}
+@media (max-width:560px){h1{font-size:1.25rem}.card{padding:16px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="7" fill="#fca311"/><text x="17" y="24" font-family="Arial,sans-serif" font-size="19" font-weight="bold" text-anchor="middle" fill="#14213d">P</text></svg>
+      <div><h1>Parking Charge Check</h1></div>
+    </div>
+    <p class="tagline">Is your private parking charge valid under the new UK Code of Practice? Free checker for charges issued from 21 December 2026 — cancellation grounds, £20 reductions, appeal deadlines, and what changes in March 2027.</p>
+  </div>
+</header>
+<main>
+
+<div class="disclaimer"><b>Guidance, not legal advice.</b> This tool explains the Private Parking Code of Practice (in force 21&nbsp;December&nbsp;2026) in plain English. It cannot decide your case. For free specialist help in England and Wales, see <a href="https://www.citizensadvice.org.uk/consumer/guarantees-and-warranties/parking-fines-and-charges/" rel="noopener">Citizens Advice</a> or <a href="https://www.ipsea.org.uk/" rel="noopener">IPSEA</a>-style specialist charities for your situation.</div>
+
+<div class="card" id="intro">
+  <h2>Check your parking charge in about a minute</h2>
+  <p class="muted">The <b>Private Parking Code of Practice</b> came into force on <b>21 December 2026</b>, replacing the old industry code. It gives you new rights: minimum grace periods, cancellation for circumstances beyond your control, and £20 reductions for genuine mistakes. Answer a few questions and this tool tells you which rule — if any — applies to your charge, your deadlines, and wording you can copy into an appeal.</p>
+  <ul class="plain muted">
+    <li><b>Private, by design:</b> nothing you type is stored or sent anywhere. No cookies, no accounts.</li>
+    <li><b>Free:</b> no sign-up, no "no win no fee" middlemen.</li>
+    <li><b>Sourced:</b> built from the Code itself (66 pages, ISBN 978-1-5286-6866-8) and government guidance — links at the bottom.</li>
+  </ul>
+  <button class="btn" onclick="start()">Check my charge</button>
+</div>
+
+<div class="card" id="wizard" hidden></div>
+<div class="card" id="result" hidden></div>
+
+<div class="card">
+  <h2>What changed on 21 December 2026</h2>
+  <p class="muted">The Code replaced the parking industry's own Sector Single Code and applies across England, Scotland and Wales. The headline changes:</p>
+  <ul class="plain">
+    <li><b>Minimum 5-minute consideration period</b> to read the terms before you're deemed to have accepted them, plus a <b>10-minute grace period</b> after your parking session ends (10+10 at sites over 500 spaces) — no charge may apply within these. <span class="clause">Code clause 5 &amp; Annex B</span></li>
+    <li><b>Charges capped at £100.</b> <span class="clause">clause 8.2.1</span></li>
+    <li><b>Cancellation for circumstances beyond your control</b> — medical emergencies, breakdowns and similar — via the new <b>Appeals Charter</b>. <span class="clause">Appeals Charter</span></li>
+    <li><b>£20 reductions for genuine mistakes</b> — e.g. wrong registration number, or a permit not displayed but supplied afterwards — reduced to a maximum of £20, held for 14 days. <span class="clause">Appeals Charter</span></li>
+    <li><b>Stronger appeals:</b> appeal within 28 days; operators must respond within 28 days; if the operator doesn't apply the Code's rules correctly, the appeal must be upheld; non-compliant operators risk losing access to DVLA data. <span class="clause">clause 8.3</span></li>
+    <li><b>Independent second-stage appeals:</b> decision-makers must have no links to the parking industry, and fairness figures must be published annually. <span class="clause">clause 2.31</span></li>
+  </ul>
+  <p class="small-note"><b>Important:</b> the Code is <b>not retrospective</b>. Charges for events before 21 December 2026 fall under the old rules — you can still appeal them, but under the previous code and the appeals service named on your notice.</p>
+</div>
+
+<div class="card">
+  <h2>What changes on 19 March 2027</h2>
+  <p class="muted">The government's transitional enforcement policy gives operators until <b>19 March 2027</b> to comply with these standards. After that date, non-compliance is enforceable:</p>
+  <ul class="plain">
+    <li><b>Appeals after paying:</b> a new right to appeal a charge you've already paid, if you can evidence operator wrongdoing. <span class="clause">clause 8.3.1(d)</span></li>
+    <li><b>Challenge before debt recovery:</b> you must get the chance to challenge a charge <i>before</i> debt-recovery fees are added. <span class="clause">clause 10</span></li>
+    <li><b>Clearer notices</b> that can't be mistaken for official penalties, with consistent appeal information and a GOV.UK link. <span class="clause">clause 8.1</span></li>
+    <li><b>Self-ticketing rules:</b> charges on windscreens by self-ticketers preferred over post-by-default. <span class="clause">clause 15</span></li>
+    <li><b>Signage and landowner authority:</b> existing sites must meet signage standards, and operators must prove they have proper authority to enforce. <span class="clause">clauses 3–6, 14</span></li>
+  </ul>
+  <p class="small-note">A further consultation on 5-minute periods at pick-up/drop-off zones is planned for 2027.</p>
+</div>
+
+<div class="card">
+  <h2>Key numbers to remember</h2>
+  <ul class="timeline">
+    <li><b>21 December 2026</b> — Code in force. Charges from this date are judged against it.</li>
+    <li><b>28 days</b> — your window to appeal a charge notice from the day it's delivered to you. <span class="clause">clause 8.3</span></li>
+    <li><b>28 days</b> — the operator's window to decide your first-stage appeal (or acknowledge and give a timeframe).</li>
+    <li><b>+14 days</b> — if you appealed in time, your discounted rate stays open for 14 days after a rejected appeal. It's only lost if you then also lose the second-stage appeal.</li>
+    <li><b>£20</b> — the maximum charge for genuine mistakes (wrong reg, permit slip-ups) after a successful appeal, held for 14 days.</li>
+    <li><b>£100</b> — the absolute cap on any private parking charge. <span class="clause">clause 8.2.1</span></li>
+    <li><b>19 March 2027</b> — second wave: paid-charge appeals, pre-debt-recovery challenges, clearer notices, self-ticketing rules become enforceable.</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h2>Where to appeal</h2>
+  <p><b>First stage:</b> the parking operator, using the contact details on your charge notice. They must decide within 28 days and must follow the Appeals Charter.</p>
+  <p><b>Second stage:</b> if rejected, you have a right to a binding decision from the appropriate second-stage appeals service (the Code doesn't name one — it depends on the operator's trade association; the independent bodies replacing them are being set up). The service's own deadline for referring your appeal is usually stated on the operator's rejection letter — check it carefully, as it's often shorter than the first-stage window.</p>
+  <p class="small-note">Council-issued Penalty Charge Notices (on-street parking) are a different process entirely — this tool covers private land only.</p>
+</div>
+
+<div class="card">
+  <h2>Sources</h2>
+  <ul class="plain muted">
+    <li><a href="https://www.gov.uk/government/publications/private-parking-code-of-practice" rel="noopener">Private Parking Code of Practice — GOV.UK</a> (in force 21 Dec 2026)</li>
+    <li><a href="https://www.gov.uk/government/publications/private-parking-code-of-practice/private-parking-code-of-practice-transitional-enforcement-policy" rel="noopener">Transitional enforcement policy — GOV.UK</a> (19 March 2027 deadlines)</li>
+    <li><a href="https://www.gov.uk/government/news/driving-home-for-christmas-new-parking-rules-take-effect" rel="noopener">New parking rules take effect — GOV.UK press release, 21 Dec 2026</a></li>
+    <li>Parking (Code of Practice) Act 2019 — the statute behind the Code</li>
+  </ul>
+</div>
+
+</main>
+<footer>
+  <p>Parking Charge Check — a free, independent explainer. Not affiliated with any parking operator, trade association or appeals service. Not legal advice.</p>
+  <p>Questions or corrections: <a href="mailto:peppercornpath@gmail.com">peppercornpath@gmail.com</a></p>
+</footer>
+
+<script>
+"use strict";
+const CODE_START = "2026-12-21";
+const state = { step: 0, date: "", site: "", event: "", minutes: "", siteSigns: "", permitProof: "", evidence: "", exemptType: "", considerBuy: "" };
+const wizard = document.getElementById("wizard");
+const result = document.getElementById("result");
+const intro = document.getElementById("intro");
+
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+function radios(name, options, current){
+  return options.map(([v,label]) =>
+    `<label class="opt"><input type="radio" name="${name}" value="${v}" ${current===v?"checked":""}><span>${label}</span></label>`).join("");
+}
+function render(){
+  wizard.hidden = false;
+  result.hidden = true;
+  const s = state.step;
+  let html = `<div class="progress">Step ${s} of 4</div>`;
+  if (s === 1){
+    html += `<fieldset><legend>When was the parking charge issued (or the event it relates to)?</legend>
+      <input type="date" id="f-date" value="${esc(state.date)}" max="${new Date().toISOString().slice(0,10)}">
+      <p class="small-note">The Code only applies to events from 21 December 2026. Earlier events are judged under the old rules — we'll still point you the right way.</p></fieldset>
+      <button class="btn" onclick="next()">Continue</button>`;
+  } else if (s === 2){
+    html += `<fieldset><legend>Where was the charge issued?</legend>
+      ${radios("site", [
+        ["public","A car park open to the public — supermarket, shopping centre, pay &amp; display, visitor parking"],
+        ["restricted","Restricted land — residents' bays, staff parking, Blue Badge bays, loading bays"],
+        ["unsure","Not sure"]
+      ], state.site)}</fieldset>
+      <button class="btn" onclick="next()">Continue</button> <button class="btn secondary" onclick="back()">Back</button>`;
+  } else if (s === 3){
+    html += `<fieldset><legend>What happened?</legend>
+      ${radios("event", [
+        ["overstay","I overstayed my paid parking period by a few minutes"],
+        ["registration","I entered the wrong registration number"],
+        ["permit","I forgot to display a parking permit (or bought the wrong ticket)"],
+        ["emergency","A medical emergency or urgent personal circumstance"],
+        ["breakdown","My vehicle broke down on site"],
+        ["exempt","I was in an emergency vehicle or Blue Badge situation"],
+        ["consideration","I was charged although I was still deciding whether to park / paying on site"],
+        ["other","Something else"]
+      ], state.event)}</fieldset>
+      <button class="btn" onclick="next()">Continue</button> <button class="btn secondary" onclick="back()">Back</button>`;
+  } else if (s === 4){
+    const e = state.event;
+    if (e === "overstay"){
+      html += `<fieldset><legend>How many minutes after your session ended was the charge issued?</legend>
+        <input type="number" id="f-minutes" min="0" max="999" value="${esc(state.minutes)}" placeholder="e.g. 7"></fieldset>
+        <fieldset><legend>Did the site signage clearly display the parking terms and charges?</legend>
+        ${radios("siteSigns", [["yes","Yes — clear and visible"],["no","No — unclear, missing or obstructed"],["unsure","Not sure"]], state.siteSigns)}</fieldset>
+        <button class="btn" onclick="finish()">See result</button> <button class="btn secondary" onclick="back()">Back</button>`;
+    } else if (e === "permit"){
+      html += `<fieldset><legend>Did you later supply proof of a valid permit or payment (e.g. a copy, app screenshot, receipt)?</legend>
+        ${radios("permitProof", [["yes","Yes — I supplied it after the charge"],["no","No / not yet"]], state.permitProof)}</fieldset>
+        <button class="btn" onclick="finish()">See result</button> <button class="btn secondary" onclick="back()">Back</button>`;
+    } else if (e === "emergency" || e === "breakdown"){
+      html += `<fieldset><legend>Do you have evidence of what happened?</legend>
+        ${radios("evidence", [["yes","Yes — e.g. medical note, hospital record, breakdown receipt, photo"],["no","Not really"]], state.evidence)}</fieldset>
+        <button class="btn" onclick="finish()">See result</button> <button class="btn secondary" onclick="back()">Back</button>`;
+    } else if (e === "exempt"){
+      html += `<fieldset><legend>Which applies?</legend>
+        ${radios("exemptType", [
+          ["bma","Emergency services vehicle displaying a BMA or authorised Health Emergency badge"],
+          ["recovery","Breakdown assistance / recovery vehicle recovering a broken-down vehicle"],
+          ["badge","I hold a Blue Badge (but parked in a normal bay)"],
+          ["other","Other"]
+        ], state.exemptType)}</fieldset>
+        <button class="btn" onclick="finish()">See result</button> <button class="btn secondary" onclick="back()">Back</button>`;
+    } else if (e === "consideration"){
+      html += `<fieldset><legend>Did you decide to park and pay (or buy a ticket) within about 5 minutes of arriving?</legend>
+        ${radios("considerBuy", [["yes","Yes — I was paying / deciding within minutes"],["no","No — I'd been parked a while"]], state.considerBuy)}</fieldset>
+        <button class="btn" onclick="finish()">See result</button> <button class="btn secondary" onclick="back()">Back</button>`;
+    } else {
+      html += `<p class="muted">No extra questions for this one — we'll give you the general route.</p>
+        <button class="btn" onclick="finish()">See result</button> <button class="btn secondary" onclick="back()">Back</button>`;
+    }
+  }
+  wizard.innerHTML = html;
+}
+function readForm(){
+  if (state.step === 1){ const v = document.getElementById("f-date"); if (v) state.date = v.value; }
+  if (state.step === 2){ const v = wizard.querySelector('input[name=site]:checked'); if (v) state.site = v.value; }
+  if (state.step === 3){ const v = wizard.querySelector('input[name=event]:checked'); if (v) state.event = v.value; }
+  if (state.step === 4){
+    const m = document.getElementById("f-minutes"); if (m) state.minutes = m.value;
+    const g = n => { const v = wizard.querySelector(`input[name=${n}]:checked`); return v ? v.value : state[n]; };
+    state.siteSigns = g("siteSigns"); state.permitProof = g("permitProof"); state.evidence = g("evidence");
+    state.exemptType = g("exemptType"); state.considerBuy = g("considerBuy");
+  }
+}
+function start(){ intro.hidden = true; state.step = 1; render(); wizard.scrollIntoView({behavior:"smooth", block:"start"}); }
+function back(){ readForm(); state.step = Math.max(1, state.step - 1); render(); }
+function next(){
+  readForm();
+  if (state.step === 1){
+    if (!state.date){ alert("Please enter the date the charge (or event) relates to."); return; }
+    if (state.date < CODE_START){ showOldRules(); return; }
+  }
+  if (state.step === 2 && !state.site){ alert("Please choose one."); return; }
+  if (state.step === 3 && !state.event){ alert("Please choose one."); return; }
+  state.step++; render();
+}
+function finish(){ readForm(); showResult(); }
+function showOldRules(){
+  wizard.hidden = true;
+  result.hidden = false;
+  result.innerHTML = `
+    <span class="badge warn">Old rules apply</span>
+    <h2 style="margin:10px 0 6px">This event predates the new Code</h2>
+    <p>The Code is <b>not retrospective</b> — it doesn't apply to events or disputes before <b>21 December 2026</b>. Your charge is judged under the previous industry code (the Sector Single Code) and the terms on your notice.</p>
+    <p>You can still appeal:</p>
+    <ul class="plain">
+      <li>Appeal to the <b>operator</b> using the contact details on the notice — typically within 28 days, but check the notice for the exact window.</li>
+      <li>If rejected, use the <b>second-stage appeals service</b> named on the notice (e.g. POPLA or the IEAS, depending on the operator's association) — their referral deadlines are usually shorter, so act fast.</li>
+    </ul>
+    <p class="small-note">If the charge relates to an event <b>on or after 21 December 2026</b>, <a href="#" onclick="state.date='';state.step=1;render();return false;">re-run the checker with the correct date</a>.</p>`;
+  result.scrollIntoView({behavior:"smooth", block:"start"});
+}
+function showResult(){
+  wizard.hidden = true;
+  result.hidden = false;
+  const e = state.event;
+  let verdict = "", badge = "", body = "", clause = [], letter = "";
+  const publicSite = state.site !== "restricted";
+
+  if (e === "overstay"){
+    const mins = parseInt(state.minutes || "-1", 10);
+    if (publicSite && mins >= 0 && mins <= 10){
+      badge = '<span class="badge ok">Likely cancellable</span>';
+      verdict = "Your charge falls inside the Code's mandatory grace period";
+      body = `<p>Annex B of the Code requires a <b>minimum 10-minute grace period</b> after your parking session ends at sites open to the public — no charge may apply within it. You say the charge was issued <b>${mins} minute${mins===1?"":"s"}</b> after your session ended${mins===0?" (immediately)":""}, which is inside that minimum.</p>
+        <p>Caveats: the grace period doesn't apply on restricted land (residents', staff, Blue Badge or loading bays), and the site must be one where public parking is invited. If the signage didn't clearly display the terms and charges, that's a further compliance point in your favour.</p>`;
+      clause = ["Code clause 5.2 &amp; Annex B (grace period)", "Code clause 8.1 (notice standards — from 19 Mar 2027)"];
+      letter = `I appeal parking charge [reference] dated [date], issued at [location]. The charge was issued ${mins} minute${mins===1?"":"s"} after my parking session ended. Annex B of the Private Parking Code of Practice (in force 21 December 2026) requires a minimum 10-minute grace period at sites open to the public, within which no parking charge may apply. I ask that the charge be cancelled. If you disagree, please refer my appeal to the appropriate second-stage appeals service (Code clause 8.3.6) and confirm your decision within 28 days as the Code requires.`;
+    } else if (publicSite && mins > 10){
+      badge = '<span class="badge warn">Weaker case — appeal anyway</span>';
+      verdict = "Outside the mandatory grace period, but compliance points remain";
+      body = `<p>At ${mins} minutes, the charge is outside the Code's 10-minute minimum grace period, so a cancellation on that ground alone is unlikely. However, operators must still meet the Code's other standards — clear notices, correct signage, and (from 19 March 2027) notices that can't be mistaken for official penalties. If any of those failed, or if you have mitigating circumstances (see the Appeals Charter), appeal and set them out.</p>`;
+      clause = ["Code clause 8.1–8.2 (notices &amp; cap)", "Appeals Charter (mitigating circumstances)"];
+      letter = `I appeal parking charge [reference] dated [date], issued at [location]. Although the charge falls outside the Code's minimum grace period, I appeal because [state your reason: signage not clearly displayed / terms not brought to my attention / mitigating circumstances under the Appeals Charter / other]. Please consider my appeal under the Private Parking Code of Practice and the Appeals Charter, and refer it to the appropriate second-stage appeals service if rejected.`;
+    } else if (state.site === "restricted"){
+      badge = '<span class="badge warn">Restricted land — different rules</span>';
+      verdict = "Grace periods don't apply where public parking isn't invited";
+      body = `<p>The Code's consideration and grace periods apply where public parking is invited. On restricted land (residents', staff, Blue Badge bays, loading bays) they generally don't — a charge for parking there can stand. Your routes: check the operator had proper authority to enforce (a Code requirement that becomes enforceable on 19 March 2027), check the notice met signage standards, or cite any mitigating circumstance under the Appeals Charter.</p>`;
+      clause = ["Code Annex B (scope)", "Code clause 14 (landowner authority — from 19 Mar 2027)"];
+      letter = `I appeal parking charge [reference] dated [date], issued at [location]. I appeal on the following grounds: [authority of operator to enforce / compliance of signage and notices with the Code / mitigating circumstances under the Appeals Charter]. Please consider my appeal under the Private Parking Code of Practice and refer it to the appropriate second-stage appeals service if rejected.`;
+    } else {
+      badge = '<span class="badge warn">Not enough detail</span>';
+      verdict = "Tell us roughly how long after your session ended the charge was issued";
+      body = `<p>The key question is whether the charge fell inside the Code's minimum grace period (10 minutes at public sites). Re-run the checker with an estimate — even "about 5 minutes" is enough to get a useful answer.</p>`;
+      letter = "";
+    }
+  } else if (e === "registration"){
+    badge = '<span class="badge ok">Likely £20 reduction</span>';
+    verdict = "Genuine mistakes are capped at £20 under the Appeals Charter";
+    body = `<p>Under the Appeals Charter, where the charge arose from a genuine mistake such as <b>entering the wrong registration number</b>, it should be <b>reduced to a maximum of £20</b>, and that reduced rate stands for 14 days. Supply any evidence you have (photo of the vehicle, payment app history, the correct reg) to strengthen the appeal.</p>`;
+    clause = ["Appeals Charter (£20 reduction category)"];
+    letter = `I appeal parking charge [reference] dated [date], issued at [location]. The charge arose because I entered my registration number incorrectly — my correct registration is [reg]. Under the Appeals Charter to the Private Parking Code of Practice (in force 21 December 2026), charges arising from this kind of genuine mistake should be reduced to a maximum of £20, held for 14 days. I ask that the charge be reduced accordingly. If you reject my appeal, please refer it to the appropriate second-stage appeals service (Code clause 8.3.6).`;
+  } else if (e === "permit"){
+    if (state.permitProof === "yes"){
+      badge = '<span class="badge ok">Likely £20 reduction</span>';
+      verdict = "Permit supplied after the event — the Charter's £20 category applies";
+      body = `<p>The Code's examples include a permit not displayed where the driver <b>subsequently supplies a copy</b> of a valid permit: the charge should be reduced to <b>£20</b> (held for 14 days), not cancelled in full or left at full price. Attach your proof (app screenshot, receipt, copy of the permit) to the appeal.</p>`;
+      clause = ["Appeals Charter (£20 reduction category)"];
+      letter = `I appeal parking charge [reference] dated [date], issued at [location]. I did not display my parking permit at the time, but I have since supplied proof of a valid permit [date/details]. Under the Appeals Charter to the Private Parking Code of Practice (in force 21 December 2026), the charge should be reduced to a maximum of £20 in these circumstances. I ask that the charge be reduced accordingly. If you reject my appeal, please refer it to the appropriate second-stage appeals service (Code clause 8.3.6).`;
+    } else {
+      badge = '<span class="badge warn">Appeal and supply proof now</span>';
+      verdict = "No proof yet — the £20 category depends on supplying it";
+      body = `<p>If you can obtain proof of a valid permit or payment (app history, receipt, copy), the Appeals Charter's £20-reduction category should apply once you supply it. If you genuinely had no permit or payment, appeal anyway: the operator must consider mitigating circumstances, and the charge must still comply with the Code's notice and cap rules.</p>`;
+      clause = ["Appeals Charter (mitigating circumstances; £20 category)"];
+      letter = `I appeal parking charge [reference] dated [date], issued at [location]. [Explain: permit not displayed / ticket purchase issue] and [state whether you can supply proof, and when]. Under the Private Parking Code of Practice and its Appeals Charter, I ask that the charge be [cancelled / reduced to £20] given these circumstances. If you reject my appeal, please refer it to the appropriate second-stage appeals service (Code clause 8.3.6).`;
+    }
+  } else if (e === "emergency" || e === "breakdown"){
+    if (state.evidence === "yes"){
+      badge = '<span class="badge ok">Likely cancellable</span>';
+      verdict = "Circumstances beyond your control — the Appeals Charter says cancel";
+      body = `<p>The Code's Appeals Charter covers <b>circumstances beyond the driver's control</b> — medical emergencies and breakdowns are the classics. Where reasonable evidence exists, the charge <b>should be cancelled on appeal</b>. Attach your evidence (medical note, hospital records, breakdown receipt, photos).</p>`;
+      clause = ["Appeals Charter (cancellation category)"];
+      letter = `I appeal parking charge [reference] dated [date], issued at [location]. The overstay was caused by [a medical emergency / my vehicle breaking down on site], a circumstance beyond my control. Evidence is enclosed [describe]. Under the Appeals Charter to the Private Parking Code of Practice (in force 21 December 2026), the charge should be cancelled in these circumstances. If you reject my appeal, please refer it to the appropriate second-stage appeals service (Code clause 8.3.6).`;
+    } else {
+      badge = '<span class="badge warn">Get evidence, then appeal</span>';
+      verdict = "Cancellation depends on reasonable evidence";
+      body = `<p>The Charter's cancellation category requires <b>reasonable evidence</b> — a medical note, hospital record, breakdown receipt, or photos. Gather what you can, then appeal. Even without documents, state the circumstances clearly; operators must consider mitigating circumstances, and a second-stage service can weigh the balance.</p>`;
+      clause = ["Appeals Charter (cancellation category)"];
+      letter = `I appeal parking charge [reference] dated [date], issued at [location]. The overstay was caused by [a medical emergency / my vehicle breaking down], a circumstance beyond my control. I [will enclose / enclose] evidence of this [describe]. Under the Appeals Charter to the Private Parking Code of Practice (in force 21 December 2026), the charge should be cancelled. If you reject my appeal, please refer it to the appropriate second-stage appeals service (Code clause 8.3.6).`;
+    }
+  } else if (e === "exempt"){
+    if (state.exemptType === "bma" || state.exemptType === "recovery"){
+      badge = '<span class="badge ok">Should not have been issued</span>';
+      verdict = "Exempt vehicle — no charge may be issued at all";
+      body = `<p>The Appeals Charter's exemption list includes emergency services vehicles displaying a BMA or authorised Health Emergency badge, and breakdown/recovery vehicles recovering a broken-down vehicle. In these cases <b>no charge should be issued in the first place</b> — appeal for immediate cancellation and point to the Charter's exemptions.</p>`;
+      clause = ["Appeals Charter (exemptions)"];
+      letter = `I appeal parking charge [reference] dated [date], issued at [location]. The vehicle was [an emergency services vehicle displaying a BMA/Health Emergency badge / a breakdown recovery vehicle recovering a broken-down vehicle]. Under the exemptions in the Appeals Charter to the Private Parking Code of Practice (in force 21 December 2026), no parking charge should have been issued. I ask that the charge be cancelled immediately. If this is not resolved, I will refer the matter to the appropriate second-stage appeals service (Code clause 8.3.6).`;
+    } else if (state.exemptType === "badge"){
+      badge = '<span class="badge warn">Blue Badge alone doesn't exempt you</span>';
+      verdict = "A Blue Badge in a normal bay is still a chargeable parking event";
+      body = `<p>Holding a Blue Badge does not by itself exempt you from charges in ordinary bays — the Charter's exemptions cover specific situations (e.g. parked in a valid Blue Badge bay with the badge displayed, or waiting for a pickup where local rules allow). Check where you were parked and whether you displayed the badge correctly; if you were in a valid Blue Badge bay, cite that. Otherwise appeal on the merits (signage, terms, mitigating circumstances).</p>`;
+      clause = ["Appeals Charter (exemptions)", "Code Annex B (scope)"];
+      letter = `I appeal parking charge [reference] dated [date], issued at [location]. [Explain: I was parked in a valid Blue Badge bay displaying my badge / other circumstances]. Under the Private Parking Code of Practice and its Appeals Charter, I ask that the charge be cancelled. If you reject my appeal, please refer it to the appropriate second-stage appeals service (Code clause 8.3.6).`;
+    } else {
+      badge = '<span class="badge warn">Appeal on the facts</span>';
+      verdict = "Set out your situation — the Charter covers more than the headline cases";
+      body = `<p>Appeal to the operator with the full facts. The Charter requires mitigation to be considered, and the operator must follow the Code's standards (clear notices, £100 cap, correct signage). If rejected, you have a binding second-stage route.</p>`;
+      clause = ["Appeals Charter", "Code clause 8.2.1 (£100 cap)"];
+      letter = `I appeal parking charge [reference] dated [date], issued at [location]. [Explain your circumstances fully]. Under the Private Parking Code of Practice and its Appeals Charter, I ask that the charge be cancelled or reduced. If you reject my appeal, please refer it to the appropriate second-stage appeals service (Code clause 8.3.6).`;
+    }
+  } else if (e === "consideration"){
+    if (state.considerBuy === "yes"){
+      badge = '<span class="badge ok">Likely invalid</span>';
+      verdict = "Charged inside the consideration period — the Code says no";
+      body = `<p>At sites open to the public, the Code sets a <b>minimum 5-minute consideration period</b> (10 minutes at sites over 500 spaces) to read the terms before you're deemed to have accepted them — and the Code notes the period doesn't apply where the driver pays on site within those minutes. If you were charged although you were deciding/paying within that window, the charge is vulnerable: appeal and cite Annex B.</p>`;
+      clause = ["Code clause 2.8 (consideration period) &amp; Annex B"];
+      letter = `I appeal parking charge [reference] dated [date], issued at [location]. I was still within the Code's minimum consideration period when the charge arose — I [was deciding whether to park / was purchasing a tariff on site] within [X] minutes of arriving. Under Code clause 2.8 and Annex B of the Private Parking Code of Practice (in force 21 December 2026), no charge may apply within this period. I ask that the charge be cancelled. If you reject my appeal, please refer it to the appropriate second-stage appeals service (Code clause 8.3.6).`;
+    } else {
+      badge = '<span class="badge warn">Appeal on the facts</span>';
+      verdict = "Consideration period likely expired — check the other grounds";
+      body = `<p>If you'd been parked a while, the 5-minute consideration period has probably run. Appeal anyway on the other grounds: signage and notice compliance, the £100 cap, or mitigating circumstances under the Appeals Charter.</p>`;
+      clause = ["Code clause 8.1–8.2", "Appeals Charter"];
+      letter = `I appeal parking charge [reference] dated [date], issued at [location]. [State your grounds: signage/terms not clearly displayed / amount exceeds the Code's £100 cap / mitigating circumstances]. Under the Private Parking Code of Practice, I ask that the charge be cancelled or reduced. If you reject my appeal, please refer it to the appropriate second-stage appeals service (Code clause 8.3.6).`;
+    }
+  } else {
+    badge = '<span class="badge warn">General route</span>';
+    verdict = "Appeal to the operator — the Code gives you process rights whatever the facts";
+    body = `<p>Whatever the circumstances: you have <b>28 days</b> from delivery of the notice to appeal to the operator; they must decide within <b>28 days</b> (or acknowledge and give a timeframe); if they don't apply the Code's rules correctly the appeal must be upheld; and if rejected you have a binding <b>second-stage</b> route. Check the notice for the exact appeal window and the named appeals service, and keep copies of everything.</p>`;
+    clause = ["Code clause 8.3 (appeals process)", "Code clause 2.31 (second-stage service)"];
+    letter = `I appeal parking charge [reference] dated [date], issued at [location]. [Explain your circumstances fully]. Under the Private Parking Code of Practice (in force 21 December 2026), I ask that the charge be cancelled or reduced. Please confirm your decision within 28 days as the Code requires, and if you reject my appeal, refer it to the appropriate second-stage appeals service (Code clause 8.3.6).`;
+  }
+
+  const clauseHtml = clause.map(c => `<span class="clause">${c}</span>`).join("");
+  result.innerHTML = `
+    ${badge}
+    <h2 style="margin:10px 0 6px">${verdict}</h2>
+    ${body}
+    <div>${clauseHtml}</div>
+    <h3>Your deadlines</h3>
+    <ul class="timeline">
+      <li><b>Appeal within 28 days</b> of the notice being delivered to you — operator's first stage. <span class="clause">Code clause 8.3</span></li>
+      <li><b>Operator decides within 28 days</b> (or must acknowledge and give a timeframe).</li>
+      <li><b>If rejected:</b> your discounted rate (if any) stands for a further <b>14 days</b>; then refer to the second-stage appeals service named on the notice — check that service's own (shorter) deadline.</li>
+    </ul>
+    ${letter ? `<h3>Copy into your appeal</h3>
+      <p class="small-note">Fill in the bracketed details. Keep it factual, attach evidence, and send by a method that proves delivery (email or recorded post).</p>
+      <textarea id="letterBox" readonly>${esc(letter)}</textarea>
+      <p><button class="btn secondary" onclick="copyLetter()">Copy appeal text</button> <span id="copyMsg" class="small-note"></span></p>` : ""}
+    <p style="margin-top:16px"><button class="btn secondary" onclick="restart()">Check another charge</button></p>
+    <p class="small-note">This is guidance based on the Private Parking Code of Practice and government publications — not legal advice. Outcomes depend on the facts and the evidence.</p>`;
+  result.scrollIntoView({behavior:"smooth", block:"start"});
+}
+function copyLetter(){
+  const box = document.getElementById("letterBox");
+  box.select();
+  navigator.clipboard.writeText(box.value).then(() => {
+    document.getElementById("copyMsg").textContent = "Copied — paste into your appeal.";
+  }).catch(() => {
+    document.execCommand("copy");
+    document.getElementById("copyMsg").textContent = "Copied — paste into your appeal.";
+  });
+}
+function restart(){
+  Object.assign(state, { step: 0, date: "", site: "", event: "", minutes: "", siteSigns: "", permitProof: "", evidence: "", exemptType: "", considerBuy: "" });
+  result.hidden = true; wizard.hidden = true; intro.hidden = false;
+  intro.scrollIntoView({behavior:"smooth", block:"start"});
+}
+</script>
+</body>
+</html>
